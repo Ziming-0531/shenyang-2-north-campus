@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Preserve the exact bytes of the published game and its input files.
+/index.html -text linguist-generated=true
+/src/** -text
+/src/vendor/** linguist-vendored=true
+*.webp binary
+*.png binary
